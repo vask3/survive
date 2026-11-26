@@ -19,7 +19,7 @@ check out the schematic and pcb layout images below to see how everything is wir
 - **some tiny parts** - two 5.1kΩ pull-up resistors (`R1`, `R2`) 
 - **EasyEDA** - for drawing wires, placing parts, 
 
-<img width="554" height="430" alt="image" src="https://github.com/user-attachments/assets/f71a4a0d-ad5b-4b7b-94c5-2cd49fcee891" />
+<img width="534" height="400" alt="image" src="https://github.com/user-attachments/assets/f71a4a0d-ad5b-4b7b-94c5-2cd49fcee891" />
 
 ## what it can do:
 - tracks temp, humidity, air quality, and light all at the same time
